@@ -1,5 +1,5 @@
 ### What it does
-This script allows you to get the distribution of grades for active students in a course in Canvas by scrolling the gradebook. You can use gradebook filters to get the distributions for subsets of students as needed.
+This script allows you to get the distribution of grades for all active students in a course in Canvas by scrolling the gradebook. 
 
 ### Instructions
 1. Go to a gradebook page for a course in Canvas

@@ -15,5 +15,6 @@ This script uses the [/api/v1/courses/{course_id}/users](https://canvas.instruct
 ### Known issues
 * Sometimes when you click the "Check Grade Distribution" button, nothing happens even though you can see the totals column. This happens occasionally, just refresh the page and try it again and it usually works as expected. 
 * The grades are hardcoded. A more universal solution is needed.
+* No support for gradebook filters at this stage. If the filters are in any way removing students from the gradebook, the script will not complete. Possible solutions might include adding a live count visible to the user so that a complete count is not necessary.
 
 

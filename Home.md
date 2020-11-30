@@ -3,6 +3,7 @@ Welcome to the helpful-canvas-scripts wiki!
 The instructions and notes for use of the scripts will be documented more clearly here. 
 
 ### Tampermonkey userscipts
+***
 Tampermonkey userscripts require that the Tampermonkey extension be installed first. Instructions for installing Tampermonkey can be found here: [tampermonkey.net](https://www.tampermonkey.net/)
 
 Once Tampermonkey is installed, click on any of the below links to install the scripts available in the "Tampermonkey Userscripts" folder of this respository:

@@ -1,7 +1,7 @@
 ### What it does
 This script allows you to get the distribution of grades for all active students in a course in Canvas by scrolling the gradebook. 
 
-### Instructions
+### What you do
 1. Go to a gradebook page for a course in Canvas
 2. Scroll the page down to where the added "Check Grade Distribution" button is.
 3. Scroll the gradebook table horizontally until the 'Total' column is visible.
